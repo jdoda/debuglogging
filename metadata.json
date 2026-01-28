@@ -2,11 +2,6 @@
   "name": "Enable Debug Logs",
   "description": "Turns on GNOME Shell debug logging.",
   "uuid": "debuglogging@jonathan.jdoda.ca",
-  "shell-version": [
-    "45",
-    "46",
-    "47",
-    "48"
-  ],
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
   "url": "https://github.com/jdoda/debuglogging"
 }
